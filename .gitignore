@@ -1,0 +1,26 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.cache/
+
+# Data, models and outputs: the raw files come from the data set's source, the rest from the
+# pipeline or from artifacts.zip (see the README); only the split, the model registry and the
+# test-set tables are committed
+/data/
+/models/
+/results/*
+!/results/split/
+!/results/models/
+!/results/test/
+/results/test/*.parquet
+/deliverables/
+/predictions/
+/scratch/
+/artifacts.zip*
+
+# macOS
+.DS_Store
+._*

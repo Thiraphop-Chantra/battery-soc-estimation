@@ -1,0 +1,4342 @@
+{
+  "budget": "full",
+  "torch_threads": 4,
+  "fingerprint": {
+    "python": "3.14.8",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cpu_count": "10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "pyarrow": "26.0.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.14.1",
+    "optuna": "5.0.0",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "manim": "0.22.0",
+    "av": "19.0.1",
+    "playwright": "1.64.0",
+    "typst": "0.15.0",
+    "pymupdf": "1.28.2",
+    "pythainlp": "5.4.0",
+    "icu4py": "1.1.0",
+    "uharfbuzz": "0.56.3",
+    "fonttools": "4.67.0"
+  },
+  "schemes": {
+    "main": {
+      "window_s": 600.0,
+      "train_rows": 50156,
+      "train_cycles": 176,
+      "train_keys_sha256": "c1f578d9bf116ff3a085be42de9bc22747540a479c0d0611e9c10f0e0b2adf89",
+      "estimators": {
+        "inst/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "a29b5835f666bbea889f10d7867d45b2df499d615b3da7a8a0cc24dc3dd81f11",
+          "param_sha256": "151c3b64cabd7057cb4436ff00392fc63ca40b9cc1e9aa3ba6026bba204ebd11",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492
+            ]
+          },
+          "params": {
+            "alpha": 100.0
+          },
+          "folder": "models/s2/main/inst"
+        },
+        "inst/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "d303fd6128c0987ba2ff4712a203f24e4f831dedefc05e4c226bd4aba6f4b971",
+          "param_sha256": "6aa65cb8a6b6f07aa15f20b5e0641c3d2febe82a2f9754cce371b01a72795330",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492
+            ]
+          },
+          "params": {
+            "C": 3.162,
+            "gamma": 1.0,
+            "epsilon": 1.0
+          },
+          "folder": "models/s2/main/inst"
+        },
+        "inst/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "3bca39a5844f49c8bf635e4c23d26f8335cb058813e2de0e8af94694f66d2462",
+          "param_sha256": "2cb849d6f8814bcf2b64b2363239962096eb424479a790f0be083aa9edabbb10",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492
+            ],
+            "target_mean": 50.01898422473442,
+            "target_scale": 28.882664077921756
+          },
+          "params": {
+            "n_layers": 3,
+            "width": 256,
+            "activation": "silu",
+            "dropout": 0.2968963861896275,
+            "weight_decay": 4.61883488603766e-05,
+            "lr": 0.0062978298834341145,
+            "batch_size": 1024,
+            "epochs": 50,
+            "seed": 1
+          },
+          "folder": "models/s2/main/inst",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "abce533915d4cf1f3a0866f933667cbcde51c1ac39ac02d8d13c660120ed49e1",
+              "param_sha256": "fb8c83e9929723c574c19281c46276f488cb828f2857fcebc67ab47107f2bdb8",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.2968963861896275,
+                "weight_decay": 4.61883488603766e-05,
+                "lr": 0.0062978298834341145,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 0
+              },
+              "folder": "models/s2/main/inst"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "3bca39a5844f49c8bf635e4c23d26f8335cb058813e2de0e8af94694f66d2462",
+              "param_sha256": "2cb849d6f8814bcf2b64b2363239962096eb424479a790f0be083aa9edabbb10",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.2968963861896275,
+                "weight_decay": 4.61883488603766e-05,
+                "lr": 0.0062978298834341145,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 1
+              },
+              "folder": "models/s2/main/inst"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "14e8abf2488bd0545d7af89c084dfa680c0aa6ea2035fe186476278f75f6ff36",
+              "param_sha256": "2f5643494efd35bb8a3f826941ce736892263d8eb7d29c41a9b7e9d625c4a19e",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.2968963861896275,
+                "weight_decay": 4.61883488603766e-05,
+                "lr": 0.0062978298834341145,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 2
+              },
+              "folder": "models/s2/main/inst"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "02ff6cb1e5bfa293b9b1448d03ef0309b6887ce466e53967699522d3ceed5185",
+              "param_sha256": "03c982311131216201153422db37fd6b63b43eed70566094dbb63024c2bc8a05",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.2968963861896275,
+                "weight_decay": 4.61883488603766e-05,
+                "lr": 0.0062978298834341145,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 3
+              },
+              "folder": "models/s2/main/inst"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "0d9def4ad23d893b480c5b79f0f61ab5eb6abaf96fc42b9932daf3451dc08c3e",
+              "param_sha256": "42b84537fb5b7fd7f67545879dbc1fd7dcc024cd13928c7e2b14448f0ba4acfa",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.2968963861896275,
+                "weight_decay": 4.61883488603766e-05,
+                "lr": 0.0062978298834341145,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 4
+              },
+              "folder": "models/s2/main/inst"
+            }
+          ]
+        },
+        "hist/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "806e0f7346a488788beaa2131e43ae22bd357e0c40118013d6ac29aaa5b2c32a",
+          "param_sha256": "b9a7d6c1835727bc89b04a4c1a814ff506d5af87a03deb1f3c2b3373f17fde08",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575,
+              -0.03025742399218762,
+              0.3951628740635322,
+              -0.05447557646838269,
+              0.7686418166186764,
+              -0.09461958227270481,
+              1.4687066837502363,
+              -0.16206654395076917,
+              2.7374137084249397
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492,
+              0.041392897320580324,
+              0.21753825485702136,
+              0.06198879847218567,
+              0.40922814816345515,
+              0.08124992576907028,
+              0.7337548320170747,
+              0.09553595595205373,
+              1.1515117365223342
+            ]
+          },
+          "params": {
+            "alpha": 10.0
+          },
+          "folder": "models/s2/main/hist"
+        },
+        "hist/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "481eac42e62b7877564e25667cb1d7a865c24953631a315f11c65c02cb64dd38",
+          "param_sha256": "0df38ca75f421c70e3a9c3773b1694bfc75b0bd646b8d1632e1da474fb22097e",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575,
+              -0.03025742399218762,
+              0.3951628740635322,
+              -0.05447557646838269,
+              0.7686418166186764,
+              -0.09461958227270481,
+              1.4687066837502363,
+              -0.16206654395076917,
+              2.7374137084249397
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492,
+              0.041392897320580324,
+              0.21753825485702136,
+              0.06198879847218567,
+              0.40922814816345515,
+              0.08124992576907028,
+              0.7337548320170747,
+              0.09553595595205373,
+              1.1515117365223342
+            ]
+          },
+          "params": {
+            "C": 316.2,
+            "gamma": 0.03162,
+            "epsilon": 0.1
+          },
+          "folder": "models/s2/main/hist"
+        },
+        "hist/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "98faf3144025460fbe638ad788f64527e479e76e101782793fb2dc2ff19a7034",
+          "param_sha256": "751b56db6ae94e1caabef5c1590e01471b953b96bb56abb9ada02fb9fba1033e",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575,
+              -0.03025742399218762,
+              0.3951628740635322,
+              -0.05447557646838269,
+              0.7686418166186764,
+              -0.09461958227270481,
+              1.4687066837502363,
+              -0.16206654395076917,
+              2.7374137084249397
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492,
+              0.041392897320580324,
+              0.21753825485702136,
+              0.06198879847218567,
+              0.40922814816345515,
+              0.08124992576907028,
+              0.7337548320170747,
+              0.09553595595205373,
+              1.1515117365223342
+            ],
+            "target_mean": 50.01898422473442,
+            "target_scale": 28.882664077921756
+          },
+          "params": {
+            "n_layers": 3,
+            "width": 128,
+            "activation": "relu",
+            "dropout": 0.0028127129838113243,
+            "weight_decay": 0.001163046353939381,
+            "lr": 0.0012077480118287843,
+            "batch_size": 512,
+            "epochs": 400,
+            "seed": 1
+          },
+          "folder": "models/s2/main/hist",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "1de62652a577d628708ad59397c65f3fe6a506920571e0bd5be2d7be22fb7491",
+              "param_sha256": "9b85903c1ef059278fed10639a11dc9f7390fb10f484eed79e9d1218c71cb9ff",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "relu",
+                "dropout": 0.0028127129838113243,
+                "weight_decay": 0.001163046353939381,
+                "lr": 0.0012077480118287843,
+                "batch_size": 512,
+                "epochs": 400,
+                "seed": 0
+              },
+              "folder": "models/s2/main/hist"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "98faf3144025460fbe638ad788f64527e479e76e101782793fb2dc2ff19a7034",
+              "param_sha256": "751b56db6ae94e1caabef5c1590e01471b953b96bb56abb9ada02fb9fba1033e",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "relu",
+                "dropout": 0.0028127129838113243,
+                "weight_decay": 0.001163046353939381,
+                "lr": 0.0012077480118287843,
+                "batch_size": 512,
+                "epochs": 400,
+                "seed": 1
+              },
+              "folder": "models/s2/main/hist"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "974158b3fd3c3bd62ec171484271d6c579433a4b3404e1a1c18518a219bfe86c",
+              "param_sha256": "7e8baca2cf117f22b614cc352eb59588befd970209682cfa2ca760dd3b3874b9",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "relu",
+                "dropout": 0.0028127129838113243,
+                "weight_decay": 0.001163046353939381,
+                "lr": 0.0012077480118287843,
+                "batch_size": 512,
+                "epochs": 400,
+                "seed": 2
+              },
+              "folder": "models/s2/main/hist"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "2fa07316926557307766366e00ecd0cf76d91934496ebd6143d9ccad7043e52c",
+              "param_sha256": "0f2f30aaaaf7fa49330245fb7ea16b60432dad8a30f306604f5c076a8636a321",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "relu",
+                "dropout": 0.0028127129838113243,
+                "weight_decay": 0.001163046353939381,
+                "lr": 0.0012077480118287843,
+                "batch_size": 512,
+                "epochs": 400,
+                "seed": 3
+              },
+              "folder": "models/s2/main/hist"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "0dc8d79d83a727b357833bdfddf6426b5453952eecc7f516fd351fe97153009a",
+              "param_sha256": "c09e74ad7e2f424e83c4a36017220bee134b6bb7aa9dc5cc81b54c1911df6eb8",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "relu",
+                "dropout": 0.0028127129838113243,
+                "weight_decay": 0.001163046353939381,
+                "lr": 0.0012077480118287843,
+                "batch_size": 512,
+                "epochs": 400,
+                "seed": 4
+              },
+              "folder": "models/s2/main/hist"
+            }
+          ]
+        },
+        "hist+q/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "7a352af087c059010275cee84c1d7dc58754ab6a54f535bb7b0c2ab949109fe7",
+          "param_sha256": "da74af8c982f3bbe01d4f282371fc93c6108decb8dce7be60e74fa966464eb66",
+          "features": {
+            "name": "hist+q",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": true,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600",
+              "q_ah"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575,
+              -0.03025742399218762,
+              0.3951628740635322,
+              -0.05447557646838269,
+              0.7686418166186764,
+              -0.09461958227270481,
+              1.4687066837502363,
+              -0.16206654395076917,
+              2.7374137084249397,
+              0.8019816188304538
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492,
+              0.041392897320580324,
+              0.21753825485702136,
+              0.06198879847218567,
+              0.40922814816345515,
+              0.08124992576907028,
+              0.7337548320170747,
+              0.09553595595205373,
+              1.1515117365223342,
+              0.4757904747804107
+            ]
+          },
+          "params": {
+            "alpha": 0.0
+          },
+          "folder": "models/s2/main/hist_q"
+        },
+        "hist+q/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "424205de12608a28872ccf30615b91c9abdef61c2b35c4892a767a54551dfedb",
+          "param_sha256": "98e30699d93299bd329410e9bf898593006c4ae9550ac2748a8443590269e663",
+          "features": {
+            "name": "hist+q",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": true,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600",
+              "q_ah"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575,
+              -0.03025742399218762,
+              0.3951628740635322,
+              -0.05447557646838269,
+              0.7686418166186764,
+              -0.09461958227270481,
+              1.4687066837502363,
+              -0.16206654395076917,
+              2.7374137084249397,
+              0.8019816188304538
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492,
+              0.041392897320580324,
+              0.21753825485702136,
+              0.06198879847218567,
+              0.40922814816345515,
+              0.08124992576907028,
+              0.7337548320170747,
+              0.09553595595205373,
+              1.1515117365223342,
+              0.4757904747804107
+            ]
+          },
+          "params": {
+            "C": 1000.0,
+            "gamma": 0.01,
+            "epsilon": 0.1
+          },
+          "folder": "models/s2/main/hist_q"
+        },
+        "hist+q/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "2f1f64091a4ecf45260d0448d0fd180ff79a683f8d60250e6287478f130f4941",
+          "param_sha256": "a9aa5155bda407b08c4fe494c7bb0f47d630a8b1ceddc94bd1d43f7cabdbc993",
+          "features": {
+            "name": "hist+q",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": true,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600",
+              "q_ah"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.531302255220758,
+              32.173094586195575,
+              -0.03025742399218762,
+              0.3951628740635322,
+              -0.05447557646838269,
+              0.7686418166186764,
+              -0.09461958227270481,
+              1.4687066837502363,
+              -0.16206654395076917,
+              2.7374137084249397,
+              0.8019816188304538
+            ],
+            "scale": [
+              0.22568025041802448,
+              3.693487901090492,
+              0.041392897320580324,
+              0.21753825485702136,
+              0.06198879847218567,
+              0.40922814816345515,
+              0.08124992576907028,
+              0.7337548320170747,
+              0.09553595595205373,
+              1.1515117365223342,
+              0.4757904747804107
+            ],
+            "target_mean": 50.01898422473442,
+            "target_scale": 28.882664077921756
+          },
+          "params": {
+            "n_layers": 3,
+            "width": 256,
+            "activation": "silu",
+            "dropout": 0.026342590183968857,
+            "weight_decay": 0.00031895631318846064,
+            "lr": 0.0032656152275833683,
+            "batch_size": 2048,
+            "epochs": 200,
+            "seed": 1
+          },
+          "folder": "models/s2/main/hist_q",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "ef9e772c88005fe409ad220fa5c2749c7f16af5e111c81c8a55cda31d03bfd29",
+              "param_sha256": "bdaea8aae27bcdadc71c7406d3efbc48bb9b5f1c941dacd3f062ae46c05e0ad7",
+              "features": {
+                "name": "hist+q",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": true,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600",
+                  "q_ah"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397,
+                  0.8019816188304538
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342,
+                  0.4757904747804107
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.026342590183968857,
+                "weight_decay": 0.00031895631318846064,
+                "lr": 0.0032656152275833683,
+                "batch_size": 2048,
+                "epochs": 200,
+                "seed": 0
+              },
+              "folder": "models/s2/main/hist_q"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "2f1f64091a4ecf45260d0448d0fd180ff79a683f8d60250e6287478f130f4941",
+              "param_sha256": "a9aa5155bda407b08c4fe494c7bb0f47d630a8b1ceddc94bd1d43f7cabdbc993",
+              "features": {
+                "name": "hist+q",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": true,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600",
+                  "q_ah"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397,
+                  0.8019816188304538
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342,
+                  0.4757904747804107
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.026342590183968857,
+                "weight_decay": 0.00031895631318846064,
+                "lr": 0.0032656152275833683,
+                "batch_size": 2048,
+                "epochs": 200,
+                "seed": 1
+              },
+              "folder": "models/s2/main/hist_q"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "06ed5745d596c3465791a2e21d8df58cda7f1b6264b0d51cede960bde4aa2a42",
+              "param_sha256": "246a1071a666ee936251a85faed11625e71f2603bb36f9e17e7768947e599731",
+              "features": {
+                "name": "hist+q",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": true,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600",
+                  "q_ah"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397,
+                  0.8019816188304538
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342,
+                  0.4757904747804107
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.026342590183968857,
+                "weight_decay": 0.00031895631318846064,
+                "lr": 0.0032656152275833683,
+                "batch_size": 2048,
+                "epochs": 200,
+                "seed": 2
+              },
+              "folder": "models/s2/main/hist_q"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "b392d6ab66c342c7eb0f65299ed8691b73f1ebd59f38e9425c59879d32c54fa2",
+              "param_sha256": "e35c223423814d5091ac5a527bc70c82556c4f77a0d66f2a725aa6b23a8d8147",
+              "features": {
+                "name": "hist+q",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": true,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600",
+                  "q_ah"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397,
+                  0.8019816188304538
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342,
+                  0.4757904747804107
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.026342590183968857,
+                "weight_decay": 0.00031895631318846064,
+                "lr": 0.0032656152275833683,
+                "batch_size": 2048,
+                "epochs": 200,
+                "seed": 3
+              },
+              "folder": "models/s2/main/hist_q"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "8b177d7c3befe438bbe164352f0f9ba4bd3cc9756b9e36b9ab177e6ffd255173",
+              "param_sha256": "683b9ab18d7c03326ef57b481953c7810c8a75c5f4e3d02529123ebecd7b0276",
+              "features": {
+                "name": "hist+q",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": true,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600",
+                  "q_ah"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.531302255220758,
+                  32.173094586195575,
+                  -0.03025742399218762,
+                  0.3951628740635322,
+                  -0.05447557646838269,
+                  0.7686418166186764,
+                  -0.09461958227270481,
+                  1.4687066837502363,
+                  -0.16206654395076917,
+                  2.7374137084249397,
+                  0.8019816188304538
+                ],
+                "scale": [
+                  0.22568025041802448,
+                  3.693487901090492,
+                  0.041392897320580324,
+                  0.21753825485702136,
+                  0.06198879847218567,
+                  0.40922814816345515,
+                  0.08124992576907028,
+                  0.7337548320170747,
+                  0.09553595595205373,
+                  1.1515117365223342,
+                  0.4757904747804107
+                ],
+                "target_mean": 50.01898422473442,
+                "target_scale": 28.882664077921756
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.026342590183968857,
+                "weight_decay": 0.00031895631318846064,
+                "lr": 0.0032656152275833683,
+                "batch_size": 2048,
+                "epochs": 200,
+                "seed": 4
+              },
+              "folder": "models/s2/main/hist_q"
+            }
+          ]
+        }
+      }
+    },
+    "temporal": {
+      "window_s": 600.0,
+      "train_rows": 32195,
+      "train_cycles": 110,
+      "train_keys_sha256": "f62773177badbd29a960c4b8768ed72553a06752af0dcd2b74919ca32a87f330",
+      "estimators": {
+        "inst/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "33eae47f51aaec749669f0d44928def42d378c7b6114ee7232788bd2252552d5",
+          "param_sha256": "9e57e2d565137319ae3e947718bf988111ab9c92e1ca37a126b9b691d7b8ec4c",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.552581692947742,
+              31.955843704677488
+            ],
+            "scale": [
+              0.21744864699217917,
+              3.522682110048867
+            ]
+          },
+          "params": {
+            "alpha": 100.0
+          },
+          "folder": "models/s2/temporal/inst"
+        },
+        "inst/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "377c256dea7b07074b52de2ba96d7ca1e5bd463984a0bc5d0ea28cf5ab1c6203",
+          "param_sha256": "68195b72f99387e1b330f6f392cf84696144ab1908af0df333770d0175d15174",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.552581692947742,
+              31.955843704677488
+            ],
+            "scale": [
+              0.21744864699217917,
+              3.522682110048867
+            ]
+          },
+          "params": {
+            "C": 0.1,
+            "gamma": 0.03162,
+            "epsilon": 0.1
+          },
+          "folder": "models/s2/temporal/inst"
+        },
+        "inst/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "76101798b89abc9b35fce9cde6c8bb304ac2abf7df44895243920c5d3dfd60ac",
+          "param_sha256": "aecb1f9e6953e530e2b51392dd44ba1eb909b4d89e8be2a4dd9e7eeab08c6cc7",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.552581692947742,
+              31.955843704677488
+            ],
+            "scale": [
+              0.21744864699217917,
+              3.522682110048867
+            ],
+            "target_mean": 50.0371564409018,
+            "target_scale": 28.886106688469066
+          },
+          "params": {
+            "n_layers": 3,
+            "width": 64,
+            "activation": "silu",
+            "dropout": 0.1613562048400545,
+            "weight_decay": 6.817868647924636e-05,
+            "lr": 0.00010952835123281564,
+            "batch_size": 2048,
+            "epochs": 100,
+            "seed": 1
+          },
+          "folder": "models/s2/temporal/inst",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "3d8e912095b77493e4dc7cb305635d41d63b1a1185c8816368747c2a43430c57",
+              "param_sha256": "848e9a09dda2dc8e8d8e8074b796cc09fa4e719ef209c196d585d16d3835f3ad",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 64,
+                "activation": "silu",
+                "dropout": 0.1613562048400545,
+                "weight_decay": 6.817868647924636e-05,
+                "lr": 0.00010952835123281564,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 0
+              },
+              "folder": "models/s2/temporal/inst"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "76101798b89abc9b35fce9cde6c8bb304ac2abf7df44895243920c5d3dfd60ac",
+              "param_sha256": "aecb1f9e6953e530e2b51392dd44ba1eb909b4d89e8be2a4dd9e7eeab08c6cc7",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 64,
+                "activation": "silu",
+                "dropout": 0.1613562048400545,
+                "weight_decay": 6.817868647924636e-05,
+                "lr": 0.00010952835123281564,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 1
+              },
+              "folder": "models/s2/temporal/inst"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "23f9494575244bce73e5853b512c1c387a37e4f27b5e7b038aef7dab9868084b",
+              "param_sha256": "c9fb07f314734a09a5608b9074c49e924d491207ff60237cd03d69cdbce5a923",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 64,
+                "activation": "silu",
+                "dropout": 0.1613562048400545,
+                "weight_decay": 6.817868647924636e-05,
+                "lr": 0.00010952835123281564,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 2
+              },
+              "folder": "models/s2/temporal/inst"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "e494ab84d5298fda4823435d24276f370c6f17ff1677ce88ec6438dba1af839a",
+              "param_sha256": "72e7c36b59056bf309802998b778fa7317367a972c96a7b0044d419badf9367a",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 64,
+                "activation": "silu",
+                "dropout": 0.1613562048400545,
+                "weight_decay": 6.817868647924636e-05,
+                "lr": 0.00010952835123281564,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 3
+              },
+              "folder": "models/s2/temporal/inst"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "dede0419a0047c1908a20495389dd23ddc9b016fd422cdfcb1f1948e6389722e",
+              "param_sha256": "3c6a6f32bcac42efe2631c6ef905a6a97d8fde647782bf31e500cc6c9eb95667",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 64,
+                "activation": "silu",
+                "dropout": 0.1613562048400545,
+                "weight_decay": 6.817868647924636e-05,
+                "lr": 0.00010952835123281564,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 4
+              },
+              "folder": "models/s2/temporal/inst"
+            }
+          ]
+        },
+        "hist/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "318792b9599e8bb7e3a7fb6681ebd475930baa3730fd2a9ce58d86280297b83f",
+          "param_sha256": "6258e80d9df5b2fbfeccc768077c69abc9b0171922448860cc21f61a440ef6ba",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.552581692947742,
+              31.955843704677488,
+              -0.028123632931081576,
+              0.3566458438566022,
+              -0.050107414665298444,
+              0.6943390316741009,
+              -0.08629847970675783,
+              1.329482678670241,
+              -0.14749442256321366,
+              2.4889253223996164
+            ],
+            "scale": [
+              0.21744864699217917,
+              3.522682110048867,
+              0.04312569096422313,
+              0.20869395596392748,
+              0.06334003278662638,
+              0.39171097636969143,
+              0.0811361574763849,
+              0.7044655305787747,
+              0.09318081919170718,
+              1.108323800435159
+            ]
+          },
+          "params": {
+            "alpha": 1000.0
+          },
+          "folder": "models/s2/temporal/hist"
+        },
+        "hist/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "c626e44fa36d38a3e478e9388536ee8564076996c03bee2e44a45fdb942c8aec",
+          "param_sha256": "0bad164258ebabca4b3510e71f5c6749b204ab48265bd8e78795ce7bbde0ec05",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.552581692947742,
+              31.955843704677488,
+              -0.028123632931081576,
+              0.3566458438566022,
+              -0.050107414665298444,
+              0.6943390316741009,
+              -0.08629847970675783,
+              1.329482678670241,
+              -0.14749442256321366,
+              2.4889253223996164
+            ],
+            "scale": [
+              0.21744864699217917,
+              3.522682110048867,
+              0.04312569096422313,
+              0.20869395596392748,
+              0.06334003278662638,
+              0.39171097636969143,
+              0.0811361574763849,
+              0.7044655305787747,
+              0.09318081919170718,
+              1.108323800435159
+            ]
+          },
+          "params": {
+            "C": 3162.0,
+            "gamma": 0.1,
+            "epsilon": 0.1
+          },
+          "folder": "models/s2/temporal/hist"
+        },
+        "hist/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "5e98b0d4249528fdda6ba7aea68d24f9f86a3b381840ec19971e03232539137d",
+          "param_sha256": "a4f152ad77195d74cb83fcc7fe432cbeb554702b2bf3f2b7a16d6fd1cbff343c",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.552581692947742,
+              31.955843704677488,
+              -0.028123632931081576,
+              0.3566458438566022,
+              -0.050107414665298444,
+              0.6943390316741009,
+              -0.08629847970675783,
+              1.329482678670241,
+              -0.14749442256321366,
+              2.4889253223996164
+            ],
+            "scale": [
+              0.21744864699217917,
+              3.522682110048867,
+              0.04312569096422313,
+              0.20869395596392748,
+              0.06334003278662638,
+              0.39171097636969143,
+              0.0811361574763849,
+              0.7044655305787747,
+              0.09318081919170718,
+              1.108323800435159
+            ],
+            "target_mean": 50.0371564409018,
+            "target_scale": 28.886106688469066
+          },
+          "params": {
+            "n_layers": 2,
+            "width": 256,
+            "activation": "relu",
+            "dropout": 0.027621371792093723,
+            "weight_decay": 1.3415612867594482e-06,
+            "lr": 0.002932202770738663,
+            "batch_size": 1024,
+            "epochs": 200,
+            "seed": 1
+          },
+          "folder": "models/s2/temporal/hist",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "095705327e68e19acddb1be31abcbda8376d74f3d5a86b7b91b018daf0eb04d6",
+              "param_sha256": "b4dd04d97ac4ae2b2b92099505ea91d1bde10ad6107c74be9e85f345535dd56c",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488,
+                  -0.028123632931081576,
+                  0.3566458438566022,
+                  -0.050107414665298444,
+                  0.6943390316741009,
+                  -0.08629847970675783,
+                  1.329482678670241,
+                  -0.14749442256321366,
+                  2.4889253223996164
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867,
+                  0.04312569096422313,
+                  0.20869395596392748,
+                  0.06334003278662638,
+                  0.39171097636969143,
+                  0.0811361574763849,
+                  0.7044655305787747,
+                  0.09318081919170718,
+                  1.108323800435159
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.027621371792093723,
+                "weight_decay": 1.3415612867594482e-06,
+                "lr": 0.002932202770738663,
+                "batch_size": 1024,
+                "epochs": 200,
+                "seed": 0
+              },
+              "folder": "models/s2/temporal/hist"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "5e98b0d4249528fdda6ba7aea68d24f9f86a3b381840ec19971e03232539137d",
+              "param_sha256": "a4f152ad77195d74cb83fcc7fe432cbeb554702b2bf3f2b7a16d6fd1cbff343c",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488,
+                  -0.028123632931081576,
+                  0.3566458438566022,
+                  -0.050107414665298444,
+                  0.6943390316741009,
+                  -0.08629847970675783,
+                  1.329482678670241,
+                  -0.14749442256321366,
+                  2.4889253223996164
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867,
+                  0.04312569096422313,
+                  0.20869395596392748,
+                  0.06334003278662638,
+                  0.39171097636969143,
+                  0.0811361574763849,
+                  0.7044655305787747,
+                  0.09318081919170718,
+                  1.108323800435159
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.027621371792093723,
+                "weight_decay": 1.3415612867594482e-06,
+                "lr": 0.002932202770738663,
+                "batch_size": 1024,
+                "epochs": 200,
+                "seed": 1
+              },
+              "folder": "models/s2/temporal/hist"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "f5e89f2da2e55cb4977b799c8497e4fd94414dd4844ca6a8845d7e6890daf8ff",
+              "param_sha256": "f34b868201114bc57a295e4304b598b4af6ecb6316af18cf28714d495eaa950c",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488,
+                  -0.028123632931081576,
+                  0.3566458438566022,
+                  -0.050107414665298444,
+                  0.6943390316741009,
+                  -0.08629847970675783,
+                  1.329482678670241,
+                  -0.14749442256321366,
+                  2.4889253223996164
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867,
+                  0.04312569096422313,
+                  0.20869395596392748,
+                  0.06334003278662638,
+                  0.39171097636969143,
+                  0.0811361574763849,
+                  0.7044655305787747,
+                  0.09318081919170718,
+                  1.108323800435159
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.027621371792093723,
+                "weight_decay": 1.3415612867594482e-06,
+                "lr": 0.002932202770738663,
+                "batch_size": 1024,
+                "epochs": 200,
+                "seed": 2
+              },
+              "folder": "models/s2/temporal/hist"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "9846fed6e6eb343635f952ab492ba124461b13a45d9d1ce93870778eab48404b",
+              "param_sha256": "1c98fc7917b34f6a4469b329de4d18889728b534c3d3c90b15907c726b93ab10",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488,
+                  -0.028123632931081576,
+                  0.3566458438566022,
+                  -0.050107414665298444,
+                  0.6943390316741009,
+                  -0.08629847970675783,
+                  1.329482678670241,
+                  -0.14749442256321366,
+                  2.4889253223996164
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867,
+                  0.04312569096422313,
+                  0.20869395596392748,
+                  0.06334003278662638,
+                  0.39171097636969143,
+                  0.0811361574763849,
+                  0.7044655305787747,
+                  0.09318081919170718,
+                  1.108323800435159
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.027621371792093723,
+                "weight_decay": 1.3415612867594482e-06,
+                "lr": 0.002932202770738663,
+                "batch_size": 1024,
+                "epochs": 200,
+                "seed": 3
+              },
+              "folder": "models/s2/temporal/hist"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "06445ba8e66ace1282d9650296ce31e71a9f7f57246ee3f32dc311e77a191f28",
+              "param_sha256": "f3ddd9440e1de9279b29f74fdd9538f606a8ab07942574647d0cf722512e456a",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.552581692947742,
+                  31.955843704677488,
+                  -0.028123632931081576,
+                  0.3566458438566022,
+                  -0.050107414665298444,
+                  0.6943390316741009,
+                  -0.08629847970675783,
+                  1.329482678670241,
+                  -0.14749442256321366,
+                  2.4889253223996164
+                ],
+                "scale": [
+                  0.21744864699217917,
+                  3.522682110048867,
+                  0.04312569096422313,
+                  0.20869395596392748,
+                  0.06334003278662638,
+                  0.39171097636969143,
+                  0.0811361574763849,
+                  0.7044655305787747,
+                  0.09318081919170718,
+                  1.108323800435159
+                ],
+                "target_mean": 50.0371564409018,
+                "target_scale": 28.886106688469066
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.027621371792093723,
+                "weight_decay": 1.3415612867594482e-06,
+                "lr": 0.002932202770738663,
+                "batch_size": 1024,
+                "epochs": 200,
+                "seed": 4
+              },
+              "folder": "models/s2/temporal/hist"
+            }
+          ]
+        }
+      }
+    },
+    "cross_B0005": {
+      "window_s": 600.0,
+      "train_rows": 24374,
+      "train_cycles": 88,
+      "train_keys_sha256": "c6586f7e1925015dd3b7d1f3140f08add851a954e159f3382b9bbf97adf3102c",
+      "estimators": {
+        "inst/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "b3fe5222cdd66a6668f346670bf5be0d3501b92f0d39fe0c90f3614e8957ec7c",
+          "param_sha256": "d158f189afbe2ee2339db5129c18480ff57799c4d01ddeb3c8dddbe256b33c11",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5236502748674083,
+              32.31233858429558
+            ],
+            "scale": [
+              0.22821704148922675,
+              3.7166265162881666
+            ]
+          },
+          "params": {
+            "alpha": 100.0
+          },
+          "folder": "models/s2/cross_B0005/inst"
+        },
+        "inst/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "ddd62a881d1ef88b165c0e863bd225c4ee6cf13a2371e927f0a0f4d16dae0368",
+          "param_sha256": "3e1d0584568a2f6f0dc580f3304ebf2d199ede52523a09c66b25f844484a24a6",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5236502748674083,
+              32.31233858429558
+            ],
+            "scale": [
+              0.22821704148922675,
+              3.7166265162881666
+            ]
+          },
+          "params": {
+            "C": 100.0,
+            "gamma": 0.3162,
+            "epsilon": 1.0
+          },
+          "folder": "models/s2/cross_B0005/inst"
+        },
+        "inst/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "753bf8e97d93309fcf506850afa0a0ed5d963e59916619b2404624c8b76447ac",
+          "param_sha256": "4019aa188ea3f55233f66f0753fc337609077ee455c9f15512ef1ed05c3e3154",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5236502748674083,
+              32.31233858429558
+            ],
+            "scale": [
+              0.22821704148922675,
+              3.7166265162881666
+            ],
+            "target_mean": 49.980655235555226,
+            "target_scale": 28.900102123369905
+          },
+          "params": {
+            "n_layers": 3,
+            "width": 256,
+            "activation": "relu",
+            "dropout": 0.00543583266944081,
+            "weight_decay": 2.035703130026337e-06,
+            "lr": 0.00018201284405368413,
+            "batch_size": 1024,
+            "epochs": 100,
+            "seed": 1
+          },
+          "folder": "models/s2/cross_B0005/inst",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "cbb107ee573a03777494d573778087e811f8c15eeee7fd0a78d7b0b31b85fe8d",
+              "param_sha256": "8702e57119fc55c260e411691489fdbec04483d08d0b2360fee2aa41623e3fba",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.00543583266944081,
+                "weight_decay": 2.035703130026337e-06,
+                "lr": 0.00018201284405368413,
+                "batch_size": 1024,
+                "epochs": 100,
+                "seed": 0
+              },
+              "folder": "models/s2/cross_B0005/inst"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "753bf8e97d93309fcf506850afa0a0ed5d963e59916619b2404624c8b76447ac",
+              "param_sha256": "4019aa188ea3f55233f66f0753fc337609077ee455c9f15512ef1ed05c3e3154",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.00543583266944081,
+                "weight_decay": 2.035703130026337e-06,
+                "lr": 0.00018201284405368413,
+                "batch_size": 1024,
+                "epochs": 100,
+                "seed": 1
+              },
+              "folder": "models/s2/cross_B0005/inst"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "124d1cf61d58206d30c00f544fd8024c614c9c54791578f8e28e25355605af3e",
+              "param_sha256": "07c81bfb4390e16598d48a5047e3b55d324a66a670740fd77bf507b2d8840f1f",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.00543583266944081,
+                "weight_decay": 2.035703130026337e-06,
+                "lr": 0.00018201284405368413,
+                "batch_size": 1024,
+                "epochs": 100,
+                "seed": 2
+              },
+              "folder": "models/s2/cross_B0005/inst"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "204e6cd8ca5f6a67871a90e101799d0f3d3e846be9d16e4d1dcf7616335ff989",
+              "param_sha256": "cf178b0eab2e6cf45c749dffa84f8b1edeea7e6a036dd9bcb2860385dc3aba20",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.00543583266944081,
+                "weight_decay": 2.035703130026337e-06,
+                "lr": 0.00018201284405368413,
+                "batch_size": 1024,
+                "epochs": 100,
+                "seed": 3
+              },
+              "folder": "models/s2/cross_B0005/inst"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "b9dde2196de954e47d82a49bf528c905f57d31754c432ab6f06c9ae1ec8a8547",
+              "param_sha256": "36559deae9cd8e0e34dc34bc4d5c4aaf73d8652040c9d58c2e8b5dea6dfea301",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "relu",
+                "dropout": 0.00543583266944081,
+                "weight_decay": 2.035703130026337e-06,
+                "lr": 0.00018201284405368413,
+                "batch_size": 1024,
+                "epochs": 100,
+                "seed": 4
+              },
+              "folder": "models/s2/cross_B0005/inst"
+            }
+          ]
+        },
+        "hist/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "c8b697ca2bdf817692f819829ea016c04038118bfa362f0f4f65debfa02e096c",
+          "param_sha256": "08768cab1a8f1867479568d25e4935f7f53095bec75e84e9f15d7c646ee31b41",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5236502748674083,
+              32.31233858429558,
+              -0.031009361770600787,
+              0.40727329997392975,
+              -0.05602829860848221,
+              0.7922739754693892,
+              -0.09773226928911524,
+              1.513962203781072,
+              -0.1674389414909909,
+              2.816953285990154
+            ],
+            "scale": [
+              0.22821704148922675,
+              3.7166265162881666,
+              0.04072553436900617,
+              0.22227999159787104,
+              0.06117144311071383,
+              0.41907315722831684,
+              0.08111640878485676,
+              0.753194248272601,
+              0.095949777058568,
+              1.1839595810720123
+            ]
+          },
+          "params": {
+            "alpha": 1.0
+          },
+          "folder": "models/s2/cross_B0005/hist"
+        },
+        "hist/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "4e939ec76ec92def36b9986392e5d98ff517186161bdf79d54134e7e887e3925",
+          "param_sha256": "955ecb7730a420a71900eb5ccf2101124cde0e70c7b48d3cb6d12209ccba35a1",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5236502748674083,
+              32.31233858429558,
+              -0.031009361770600787,
+              0.40727329997392975,
+              -0.05602829860848221,
+              0.7922739754693892,
+              -0.09773226928911524,
+              1.513962203781072,
+              -0.1674389414909909,
+              2.816953285990154
+            ],
+            "scale": [
+              0.22821704148922675,
+              3.7166265162881666,
+              0.04072553436900617,
+              0.22227999159787104,
+              0.06117144311071383,
+              0.41907315722831684,
+              0.08111640878485676,
+              0.753194248272601,
+              0.095949777058568,
+              1.1839595810720123
+            ]
+          },
+          "params": {
+            "C": 3162.0,
+            "gamma": 0.03162,
+            "epsilon": 0.1
+          },
+          "folder": "models/s2/cross_B0005/hist"
+        },
+        "hist/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "e2adf68d79aa4dec4dd3e472f49e9f7ac99390ddf2c8533c21512bc038b41d60",
+          "param_sha256": "619d587dda4c3ce571cc4c4f51269780303fc36fb9de36f42d765724c56f4c78",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5236502748674083,
+              32.31233858429558,
+              -0.031009361770600787,
+              0.40727329997392975,
+              -0.05602829860848221,
+              0.7922739754693892,
+              -0.09773226928911524,
+              1.513962203781072,
+              -0.1674389414909909,
+              2.816953285990154
+            ],
+            "scale": [
+              0.22821704148922675,
+              3.7166265162881666,
+              0.04072553436900617,
+              0.22227999159787104,
+              0.06117144311071383,
+              0.41907315722831684,
+              0.08111640878485676,
+              0.753194248272601,
+              0.095949777058568,
+              1.1839595810720123
+            ],
+            "target_mean": 49.980655235555226,
+            "target_scale": 28.900102123369905
+          },
+          "params": {
+            "n_layers": 3,
+            "width": 256,
+            "activation": "silu",
+            "dropout": 0.0019973941459410886,
+            "weight_decay": 0.0007007347041224697,
+            "lr": 0.0032884564201379743,
+            "batch_size": 1024,
+            "epochs": 400,
+            "seed": 1
+          },
+          "folder": "models/s2/cross_B0005/hist",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "0646fc5bac0395142e725487272e1ef86b718ce79a930f67750bc68cd4e22026",
+              "param_sha256": "a6ee0f7a07d1dcc85d1615bdee5cce2b1325eb09b176867ecf6e775fa38a7fc9",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558,
+                  -0.031009361770600787,
+                  0.40727329997392975,
+                  -0.05602829860848221,
+                  0.7922739754693892,
+                  -0.09773226928911524,
+                  1.513962203781072,
+                  -0.1674389414909909,
+                  2.816953285990154
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666,
+                  0.04072553436900617,
+                  0.22227999159787104,
+                  0.06117144311071383,
+                  0.41907315722831684,
+                  0.08111640878485676,
+                  0.753194248272601,
+                  0.095949777058568,
+                  1.1839595810720123
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.0019973941459410886,
+                "weight_decay": 0.0007007347041224697,
+                "lr": 0.0032884564201379743,
+                "batch_size": 1024,
+                "epochs": 400,
+                "seed": 0
+              },
+              "folder": "models/s2/cross_B0005/hist"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "e2adf68d79aa4dec4dd3e472f49e9f7ac99390ddf2c8533c21512bc038b41d60",
+              "param_sha256": "619d587dda4c3ce571cc4c4f51269780303fc36fb9de36f42d765724c56f4c78",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558,
+                  -0.031009361770600787,
+                  0.40727329997392975,
+                  -0.05602829860848221,
+                  0.7922739754693892,
+                  -0.09773226928911524,
+                  1.513962203781072,
+                  -0.1674389414909909,
+                  2.816953285990154
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666,
+                  0.04072553436900617,
+                  0.22227999159787104,
+                  0.06117144311071383,
+                  0.41907315722831684,
+                  0.08111640878485676,
+                  0.753194248272601,
+                  0.095949777058568,
+                  1.1839595810720123
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.0019973941459410886,
+                "weight_decay": 0.0007007347041224697,
+                "lr": 0.0032884564201379743,
+                "batch_size": 1024,
+                "epochs": 400,
+                "seed": 1
+              },
+              "folder": "models/s2/cross_B0005/hist"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "7f397c88e95e3ddf472bd731ab3ba0ca925bf0865d411903b6f43f213c1a7e51",
+              "param_sha256": "ecbb87704f08c23ded1f216ab6b5590d692d0d4a4150effdd89f4471c81117ef",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558,
+                  -0.031009361770600787,
+                  0.40727329997392975,
+                  -0.05602829860848221,
+                  0.7922739754693892,
+                  -0.09773226928911524,
+                  1.513962203781072,
+                  -0.1674389414909909,
+                  2.816953285990154
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666,
+                  0.04072553436900617,
+                  0.22227999159787104,
+                  0.06117144311071383,
+                  0.41907315722831684,
+                  0.08111640878485676,
+                  0.753194248272601,
+                  0.095949777058568,
+                  1.1839595810720123
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.0019973941459410886,
+                "weight_decay": 0.0007007347041224697,
+                "lr": 0.0032884564201379743,
+                "batch_size": 1024,
+                "epochs": 400,
+                "seed": 2
+              },
+              "folder": "models/s2/cross_B0005/hist"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "21312d3d71b3b6348274faa3c3eb06cb9ee5a7ab5ac38ff628e319454a2f79e8",
+              "param_sha256": "088e5a5d39f8641e4e155faecdda1c391c5e456c5b5a206aeca0b1472741ba31",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558,
+                  -0.031009361770600787,
+                  0.40727329997392975,
+                  -0.05602829860848221,
+                  0.7922739754693892,
+                  -0.09773226928911524,
+                  1.513962203781072,
+                  -0.1674389414909909,
+                  2.816953285990154
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666,
+                  0.04072553436900617,
+                  0.22227999159787104,
+                  0.06117144311071383,
+                  0.41907315722831684,
+                  0.08111640878485676,
+                  0.753194248272601,
+                  0.095949777058568,
+                  1.1839595810720123
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.0019973941459410886,
+                "weight_decay": 0.0007007347041224697,
+                "lr": 0.0032884564201379743,
+                "batch_size": 1024,
+                "epochs": 400,
+                "seed": 3
+              },
+              "folder": "models/s2/cross_B0005/hist"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "5c27efaded4de1f8d309f07b13a43919266d64abab09908586669fdbc641bc4b",
+              "param_sha256": "46361e4534101c71aa9f9510dc86a6d3f2cbbd273a72a74bfb387c3f4ed8f96a",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5236502748674083,
+                  32.31233858429558,
+                  -0.031009361770600787,
+                  0.40727329997392975,
+                  -0.05602829860848221,
+                  0.7922739754693892,
+                  -0.09773226928911524,
+                  1.513962203781072,
+                  -0.1674389414909909,
+                  2.816953285990154
+                ],
+                "scale": [
+                  0.22821704148922675,
+                  3.7166265162881666,
+                  0.04072553436900617,
+                  0.22227999159787104,
+                  0.06117144311071383,
+                  0.41907315722831684,
+                  0.08111640878485676,
+                  0.753194248272601,
+                  0.095949777058568,
+                  1.1839595810720123
+                ],
+                "target_mean": 49.980655235555226,
+                "target_scale": 28.900102123369905
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 256,
+                "activation": "silu",
+                "dropout": 0.0019973941459410886,
+                "weight_decay": 0.0007007347041224697,
+                "lr": 0.0032884564201379743,
+                "batch_size": 1024,
+                "epochs": 400,
+                "seed": 4
+              },
+              "folder": "models/s2/cross_B0005/hist"
+            }
+          ]
+        }
+      }
+    },
+    "cross_B0007": {
+      "window_s": 600.0,
+      "train_rows": 25782,
+      "train_cycles": 88,
+      "train_keys_sha256": "ede354853b1883ea944fb2595739178796357e5002c5c36106a9cae2532fe1c2",
+      "estimators": {
+        "inst/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "4c667402ef88596619efbba0637718b7562ed815a688fe9b875f25e41779d665",
+          "param_sha256": "7788144f71f0a6bad78b0e62cd5024795971e1e0e32aa5859831280f487db0d2",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5385363475771574,
+              32.04145494576031
+            ],
+            "scale": [
+              0.22301418765554765,
+              3.6666193943061467
+            ]
+          },
+          "params": {
+            "alpha": 100.0
+          },
+          "folder": "models/s2/cross_B0007/inst"
+        },
+        "inst/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "0501771ab2c0438187b5f5592850bd98f8f74fa1a042923dc8b5d8d317523085",
+          "param_sha256": "2b185bffea21b0902d359ddb0cefcf4755f72f81bfccca441484f56f918732a2",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5385363475771574,
+              32.04145494576031
+            ],
+            "scale": [
+              0.22301418765554765,
+              3.6666193943061467
+            ]
+          },
+          "params": {
+            "C": 316.2,
+            "gamma": 0.3162,
+            "epsilon": 1.0
+          },
+          "folder": "models/s2/cross_B0007/inst"
+        },
+        "inst/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "35c9b59e21d7db6fee634dd1a0fc6c997293490b3dc69cc30c0b5c18c6037e22",
+          "param_sha256": "93f0508db41b234c666170764a4d4794756fe5b17fb561810c1f81162b56c805",
+          "features": {
+            "name": "inst",
+            "window_s": 0.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [],
+            "columns": [
+              "voltage_v",
+              "temperature_c"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5385363475771574,
+              32.04145494576031
+            ],
+            "scale": [
+              0.22301418765554765,
+              3.6666193943061467
+            ],
+            "target_mean": 50.05522000094469,
+            "target_scale": 28.866121866768975
+          },
+          "params": {
+            "n_layers": 2,
+            "width": 128,
+            "activation": "tanh",
+            "dropout": 0.2541507495669522,
+            "weight_decay": 0.0001604972168029636,
+            "lr": 0.00014084444911408316,
+            "batch_size": 2048,
+            "epochs": 100,
+            "seed": 1
+          },
+          "folder": "models/s2/cross_B0007/inst",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "6a6eed1322b12867efff069bc6d9ad7a73a305c2bdbf191a55459a924c942db1",
+              "param_sha256": "5e0a24ff62b50a7d6c1547a76f5dfa6e02fe1a3eb5591b9f44b6bfb11b5cf064",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 128,
+                "activation": "tanh",
+                "dropout": 0.2541507495669522,
+                "weight_decay": 0.0001604972168029636,
+                "lr": 0.00014084444911408316,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 0
+              },
+              "folder": "models/s2/cross_B0007/inst"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "35c9b59e21d7db6fee634dd1a0fc6c997293490b3dc69cc30c0b5c18c6037e22",
+              "param_sha256": "93f0508db41b234c666170764a4d4794756fe5b17fb561810c1f81162b56c805",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 128,
+                "activation": "tanh",
+                "dropout": 0.2541507495669522,
+                "weight_decay": 0.0001604972168029636,
+                "lr": 0.00014084444911408316,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 1
+              },
+              "folder": "models/s2/cross_B0007/inst"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "f32dbfc91bea25e686132bcbe0a4e638b71cefbffdb9d720780fedeb808457d9",
+              "param_sha256": "c7fdabf8f859248ca285fb40630f47bd85fa5b5a01a1a64f2e1b8639f9daba68",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 128,
+                "activation": "tanh",
+                "dropout": 0.2541507495669522,
+                "weight_decay": 0.0001604972168029636,
+                "lr": 0.00014084444911408316,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 2
+              },
+              "folder": "models/s2/cross_B0007/inst"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "9df20fbbbd9395345f7b7587f2a7345708be00f70abfdc4b0fc0ded13e3bac5c",
+              "param_sha256": "e6828aa4e486a8616d1b19f8338e0c3926cf3b6c34bc93497e67409431a21cc3",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 128,
+                "activation": "tanh",
+                "dropout": 0.2541507495669522,
+                "weight_decay": 0.0001604972168029636,
+                "lr": 0.00014084444911408316,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 3
+              },
+              "folder": "models/s2/cross_B0007/inst"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "26e0c48c318dde3e78510e9e81485b120e63e5b6fa560efb60d64c26a4637cbf",
+              "param_sha256": "4924be833e10c9ac4e202b33239eddb0d589f3db1d542dc8c46225111c4f4add",
+              "features": {
+                "name": "inst",
+                "window_s": 0.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 2,
+                "width": 128,
+                "activation": "tanh",
+                "dropout": 0.2541507495669522,
+                "weight_decay": 0.0001604972168029636,
+                "lr": 0.00014084444911408316,
+                "batch_size": 2048,
+                "epochs": 100,
+                "seed": 4
+              },
+              "folder": "models/s2/cross_B0007/inst"
+            }
+          ]
+        },
+        "hist/LR": {
+          "file": "LR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "1d74264e476ca899c7d175fbede7902de741806ab0391128e9a2bc5476f0d9b6",
+          "param_sha256": "828ee25e9a0360b28c02630ac7aaea3e6e6ff392a53f9f5787c097073c69af00",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5385363475771574,
+              32.04145494576031,
+              -0.029546550847705355,
+              0.3837138196402916,
+              -0.05300765119327546,
+              0.7463002511921245,
+              -0.09167688452474089,
+              1.425922646622331,
+              -0.1569875424130536,
+              2.662217925957498
+            ],
+            "scale": [
+              0.22301418765554765,
+              3.6666193943061467,
+              0.0420016904193313,
+              0.21232416051013936,
+              0.0627163870651048,
+              0.3984109150140435,
+              0.0812663892643962,
+              0.7122517948275157,
+              0.09486370670689932,
+              1.1147651572381687
+            ]
+          },
+          "params": {
+            "alpha": 100.0
+          },
+          "folder": "models/s2/cross_B0007/hist"
+        },
+        "hist/SVR": {
+          "file": "SVR.joblib",
+          "kind": "sklearn",
+          "file_sha256": "adbc561f6bbc583d52e26777bc30ca6695716f29e8e5c3ee2e03ea4d963d5776",
+          "param_sha256": "946a6999f263796d9d2117a36407cfcfffbce3cd07b76c56fefa60d647fd0502",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5385363475771574,
+              32.04145494576031,
+              -0.029546550847705355,
+              0.3837138196402916,
+              -0.05300765119327546,
+              0.7463002511921245,
+              -0.09167688452474089,
+              1.425922646622331,
+              -0.1569875424130536,
+              2.662217925957498
+            ],
+            "scale": [
+              0.22301418765554765,
+              3.6666193943061467,
+              0.0420016904193313,
+              0.21232416051013936,
+              0.0627163870651048,
+              0.3984109150140435,
+              0.0812663892643962,
+              0.7122517948275157,
+              0.09486370670689932,
+              1.1147651572381687
+            ]
+          },
+          "params": {
+            "C": 10000.0,
+            "gamma": 0.1,
+            "epsilon": 0.1
+          },
+          "folder": "models/s2/cross_B0007/hist"
+        },
+        "hist/ANN": {
+          "file": "ANN_seed1.pt",
+          "kind": "ann",
+          "file_sha256": "014d75d3b879a0c173be23d188d4af1ae37aa6a71159885947fc86d2ac1b30ac",
+          "param_sha256": "84b5bd6763b30c7edf695a94659a7ea844a3e061929709fbd2eab59c7ee7b170",
+          "features": {
+            "name": "hist",
+            "window_s": 600.0,
+            "signals": [
+              "voltage_v",
+              "temperature_c"
+            ],
+            "charge": false,
+            "current": false,
+            "scales": [
+              75.0,
+              150.0,
+              300.0,
+              600.0
+            ],
+            "columns": [
+              "voltage_v",
+              "temperature_c",
+              "dV_75",
+              "dT_75",
+              "dV_150",
+              "dT_150",
+              "dV_300",
+              "dT_300",
+              "dV_600",
+              "dT_600"
+            ]
+          },
+          "scaler": {
+            "mean": [
+              3.5385363475771574,
+              32.04145494576031,
+              -0.029546550847705355,
+              0.3837138196402916,
+              -0.05300765119327546,
+              0.7463002511921245,
+              -0.09167688452474089,
+              1.425922646622331,
+              -0.1569875424130536,
+              2.662217925957498
+            ],
+            "scale": [
+              0.22301418765554765,
+              3.6666193943061467,
+              0.0420016904193313,
+              0.21232416051013936,
+              0.0627163870651048,
+              0.3984109150140435,
+              0.0812663892643962,
+              0.7122517948275157,
+              0.09486370670689932,
+              1.1147651572381687
+            ],
+            "target_mean": 50.05522000094469,
+            "target_scale": 28.866121866768975
+          },
+          "params": {
+            "n_layers": 3,
+            "width": 128,
+            "activation": "silu",
+            "dropout": 0.14027849393181996,
+            "weight_decay": 0.00014513632926148467,
+            "lr": 0.00926131091690971,
+            "batch_size": 1024,
+            "epochs": 50,
+            "seed": 1
+          },
+          "folder": "models/s2/cross_B0007/hist",
+          "seeds": [
+            {
+              "file": "ANN_seed0.pt",
+              "kind": "ann",
+              "file_sha256": "91e9f9adab34c88f2ee3dbada33f278149270f41f0b3345a868a1e6370bc8aa2",
+              "param_sha256": "e3f5fcdc8b7cd2be6e1004f0dbd3a6642801f9eb9153456b4c3883b2d662582a",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031,
+                  -0.029546550847705355,
+                  0.3837138196402916,
+                  -0.05300765119327546,
+                  0.7463002511921245,
+                  -0.09167688452474089,
+                  1.425922646622331,
+                  -0.1569875424130536,
+                  2.662217925957498
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467,
+                  0.0420016904193313,
+                  0.21232416051013936,
+                  0.0627163870651048,
+                  0.3984109150140435,
+                  0.0812663892643962,
+                  0.7122517948275157,
+                  0.09486370670689932,
+                  1.1147651572381687
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "silu",
+                "dropout": 0.14027849393181996,
+                "weight_decay": 0.00014513632926148467,
+                "lr": 0.00926131091690971,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 0
+              },
+              "folder": "models/s2/cross_B0007/hist"
+            },
+            {
+              "file": "ANN_seed1.pt",
+              "kind": "ann",
+              "file_sha256": "014d75d3b879a0c173be23d188d4af1ae37aa6a71159885947fc86d2ac1b30ac",
+              "param_sha256": "84b5bd6763b30c7edf695a94659a7ea844a3e061929709fbd2eab59c7ee7b170",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031,
+                  -0.029546550847705355,
+                  0.3837138196402916,
+                  -0.05300765119327546,
+                  0.7463002511921245,
+                  -0.09167688452474089,
+                  1.425922646622331,
+                  -0.1569875424130536,
+                  2.662217925957498
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467,
+                  0.0420016904193313,
+                  0.21232416051013936,
+                  0.0627163870651048,
+                  0.3984109150140435,
+                  0.0812663892643962,
+                  0.7122517948275157,
+                  0.09486370670689932,
+                  1.1147651572381687
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "silu",
+                "dropout": 0.14027849393181996,
+                "weight_decay": 0.00014513632926148467,
+                "lr": 0.00926131091690971,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 1
+              },
+              "folder": "models/s2/cross_B0007/hist"
+            },
+            {
+              "file": "ANN_seed2.pt",
+              "kind": "ann",
+              "file_sha256": "76478e2bd916f7c5eb985edb51e71cd2d7c88b8618e6cb592afe23ad7aecad07",
+              "param_sha256": "c1b633a377e95073272a25137aad4e0effabca17e40622e6e75594db27f19ddf",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031,
+                  -0.029546550847705355,
+                  0.3837138196402916,
+                  -0.05300765119327546,
+                  0.7463002511921245,
+                  -0.09167688452474089,
+                  1.425922646622331,
+                  -0.1569875424130536,
+                  2.662217925957498
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467,
+                  0.0420016904193313,
+                  0.21232416051013936,
+                  0.0627163870651048,
+                  0.3984109150140435,
+                  0.0812663892643962,
+                  0.7122517948275157,
+                  0.09486370670689932,
+                  1.1147651572381687
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "silu",
+                "dropout": 0.14027849393181996,
+                "weight_decay": 0.00014513632926148467,
+                "lr": 0.00926131091690971,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 2
+              },
+              "folder": "models/s2/cross_B0007/hist"
+            },
+            {
+              "file": "ANN_seed3.pt",
+              "kind": "ann",
+              "file_sha256": "fe5de9aa2ccd17aee3603fd796a70d06c70e91f93cc68e40f292ef9736c1acfc",
+              "param_sha256": "238de4d6e37c4daf4c707bec64e86bdd9a7915a952499374bb44d2f223acf6d7",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031,
+                  -0.029546550847705355,
+                  0.3837138196402916,
+                  -0.05300765119327546,
+                  0.7463002511921245,
+                  -0.09167688452474089,
+                  1.425922646622331,
+                  -0.1569875424130536,
+                  2.662217925957498
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467,
+                  0.0420016904193313,
+                  0.21232416051013936,
+                  0.0627163870651048,
+                  0.3984109150140435,
+                  0.0812663892643962,
+                  0.7122517948275157,
+                  0.09486370670689932,
+                  1.1147651572381687
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "silu",
+                "dropout": 0.14027849393181996,
+                "weight_decay": 0.00014513632926148467,
+                "lr": 0.00926131091690971,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 3
+              },
+              "folder": "models/s2/cross_B0007/hist"
+            },
+            {
+              "file": "ANN_seed4.pt",
+              "kind": "ann",
+              "file_sha256": "3be47d9d071eb1fda061dc26f0f5ea3cc932351768d2481f4615c61305bf371b",
+              "param_sha256": "2e215c28eda9e97ae8aaf78ce2cdf1a16554cfae0e9674f56c6616e5c7aa8dce",
+              "features": {
+                "name": "hist",
+                "window_s": 600.0,
+                "signals": [
+                  "voltage_v",
+                  "temperature_c"
+                ],
+                "charge": false,
+                "current": false,
+                "scales": [
+                  75.0,
+                  150.0,
+                  300.0,
+                  600.0
+                ],
+                "columns": [
+                  "voltage_v",
+                  "temperature_c",
+                  "dV_75",
+                  "dT_75",
+                  "dV_150",
+                  "dT_150",
+                  "dV_300",
+                  "dT_300",
+                  "dV_600",
+                  "dT_600"
+                ]
+              },
+              "scaler": {
+                "mean": [
+                  3.5385363475771574,
+                  32.04145494576031,
+                  -0.029546550847705355,
+                  0.3837138196402916,
+                  -0.05300765119327546,
+                  0.7463002511921245,
+                  -0.09167688452474089,
+                  1.425922646622331,
+                  -0.1569875424130536,
+                  2.662217925957498
+                ],
+                "scale": [
+                  0.22301418765554765,
+                  3.6666193943061467,
+                  0.0420016904193313,
+                  0.21232416051013936,
+                  0.0627163870651048,
+                  0.3984109150140435,
+                  0.0812663892643962,
+                  0.7122517948275157,
+                  0.09486370670689932,
+                  1.1147651572381687
+                ],
+                "target_mean": 50.05522000094469,
+                "target_scale": 28.866121866768975
+              },
+              "params": {
+                "n_layers": 3,
+                "width": 128,
+                "activation": "silu",
+                "dropout": 0.14027849393181996,
+                "weight_decay": 0.00014513632926148467,
+                "lr": 0.00926131091690971,
+                "batch_size": 1024,
+                "epochs": 50,
+                "seed": 4
+              },
+              "folder": "models/s2/cross_B0007/hist"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "rule": "lowest validation RMSE (pooled out-of-fold, clipped) on the main scheme among the frozen models whose inputs are V and T alone (inst/*, hist/*, grid/*), seed 1 for the networks; hist+q (charge counted from load-on) and coulomb counting are not candidates; when the gap to the runner-up sits inside its paired 95 % interval, below the seed SD or below the label resolution (0.3 % SOC, D11), the choice is reported as a tie and no tie-break is applied",
+  "scheme": "main",
+  "primary": "hist/ANN",
+  "runner_up": "hist/SVR",
+  "gap_rmse": 0.18638114706349884,
+  "gap_ci": [
+    0.029437337634367428,
+    0.3433249564926303
+  ],
+  "seed_sd": 0.010942663887831867,
+  "label_resolution_pct_soc": 0.3,
+  "tie": true,
+  "ranking": [
+    {
+      "estimator": "hist/ANN",
+      "rmse": 0.5580385694414747,
+      "rmse_ci": [
+        0.32484161498590886,
+        0.9586427065319075
+      ],
+      "seed_mean": 0.5445004322503013,
+      "seed_sd": 0.010942663887831867
+    },
+    {
+      "estimator": "hist/SVR",
+      "rmse": 0.7444197165049735,
+      "rmse_ci": [
+        0.43900208612491,
+        1.262319091038827
+      ],
+      "seed_mean": null,
+      "seed_sd": null
+    },
+    {
+      "estimator": "grid/LSTM",
+      "rmse": 0.9634581078969761,
+      "rmse_ci": [
+        0.20939083323890112,
+        4.43310488484158
+      ],
+      "seed_mean": 0.6907431850597209,
+      "seed_sd": 0.18335646161137215
+    },
+    {
+      "estimator": "grid/ANN",
+      "rmse": 0.9660550764369364,
+      "rmse_ci": [
+        0.472879889255991,
+        1.973571792570689
+      ],
+      "seed_mean": 0.9160528332053117,
+      "seed_sd": 0.04643107028359276
+    },
+    {
+      "estimator": "hist/LR",
+      "rmse": 3.8466958918860024,
+      "rmse_ci": [
+        2.9230070155336882,
+        5.062276349668962
+      ],
+      "seed_mean": null,
+      "seed_sd": null
+    },
+    {
+      "estimator": "inst/SVR",
+      "rmse": 4.479596554833206,
+      "rmse_ci": [
+        3.3228853496155897,
+        6.038964087760346
+      ],
+      "seed_mean": null,
+      "seed_sd": null
+    },
+    {
+      "estimator": "inst/ANN",
+      "rmse": 4.753517173196661,
+      "rmse_ci": [
+        3.3832801392648193,
+        6.67870367979213
+      ],
+      "seed_mean": 4.74660292291633,
+      "seed_sd": 0.05313255701831128
+    },
+    {
+      "estimator": "inst/LR",
+      "rmse": 6.2843972247078534,
+      "rmse_ci": [
+        4.516685196711653,
+        8.74394533997386
+      ],
+      "seed_mean": null,
+      "seed_sd": null
+    }
+  ]
+}

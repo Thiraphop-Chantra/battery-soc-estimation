@@ -1,0 +1,78 @@
+{
+  "inputs": {
+    "signals": [
+      "voltage_v",
+      "temperature_c"
+    ],
+    "current": "not an input (decision D25)",
+    "window_s": {
+      "main": 600.0,
+      "temporal": 600.0,
+      "cross_B0005": 600.0,
+      "cross_B0007": 600.0
+    },
+    "grid_step_s": 18.75,
+    "reading": "nearest own sample to t - k * grid_step_s, held at the segment's first value before load-on; segments end at a gap in sample numbers",
+    "lstm_input": "features.history_grid(rows, window_s) of V and T, oldest step first",
+    "scaling": "z-score fitted on the training rows of each fold, then of the pool"
+  },
+  "training": {
+    "search": "Optuna TPE, multivariate, seed 0, sequential, in memory",
+    "trials": {
+      "main/hist": 60,
+      "main": 30,
+      "other/hist": 30,
+      "other": 20
+    },
+    "random_startup": {
+      "main/hist": 15,
+      "main": 10,
+      "other/hist": 10,
+      "other": 8
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "search_seed": 0,
+    "primary_seed": 1,
+    "epochs": "a searched hyperparameter; no early stopping on validation folds; the pool fit uses the same number of epochs",
+    "threads": 4,
+    "selection": "pooled out-of-fold RMSE of predictions clipped to [0, 100] % SOC"
+  },
+  "evaluation": {
+    "config": {
+      "level": 0.95,
+      "band_width": 10.0,
+      "window_s": null,
+      "min_clusters": 3,
+      "method": "delete-one-chunk jackknife, t(G-1); log scale for RMSE, MAE and cycle RMSE"
+    },
+    "window_s": {
+      "main": 600.0,
+      "temporal": 600.0,
+      "cross_B0005": 600.0,
+      "cross_B0007": 600.0
+    },
+    "config_per_scheme": "replace(EvalConfig(**config), window_s=window_s[scheme]); without W the since_load grouping is left out",
+    "clip": [
+      0.0,
+      100.0
+    ],
+    "chunks_in_s3": "test blocks T1-T4: leave one out at a time, both cells together, t(G-1) quantile; a group held by fewer than 3 blocks gets no interval: each life stage, and every group of the temporal scheme, which is tested on T3 and T4 only",
+    "groupings": [
+      "all",
+      "battery",
+      "stage",
+      "soc_band",
+      "battery_stage",
+      "since_load",
+      "chunk"
+    ],
+    "predictions": "pass keyed Series with their labels to PredictionSet.build",
+    "test_use": "once, every scheme and estimator together"
+  }
+}

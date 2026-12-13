@@ -1,0 +1,17 @@
+{
+  "registry_sha256": "a2fdef87f8664eb1485304b2c2b400a65057fc7ea8bfbe62af906d8ea74d03e7",
+  "registry": [
+    "results/models/frozen.json",
+    "results/models/frozen_s3.json",
+    "results/models/primary.json",
+    "results/models/test_plan.json",
+    "results/models/protocol.json",
+    "results/validation/eval_config.json",
+    "results/split/split_spec.json",
+    "results/split/split_cycles.csv",
+    "results/split/split_schemes.csv"
+  ],
+  "primary": "hist/ANN",
+  "fixes": [],
+  "rule": "the test set is opened once; a changed registry or changed results need a fix note (a bug or leakage), recorded here and in fixes.csv"
+}
